@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/ecrpublic v1.47.13
-	github.com/docker/cli v29.10.0+incompatible
+	github.com/docker/cli v29.10.1+incompatible
 	github.com/docker/hub-tool v0.4.6
 	github.com/fatih/color v1.19.0
 	github.com/google/go-containerregistry v0.22.1
