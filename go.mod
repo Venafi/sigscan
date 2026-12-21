@@ -3,7 +3,7 @@ module github.com/venafi/sigscan
 go 1.27.3
 
 require (
-	github.com/aws/aws-sdk-go-v2/config v1.33.26
+	github.com/aws/aws-sdk-go-v2/config v1.34.2
 	github.com/aws/aws-sdk-go-v2/service/ecrpublic v1.50.2
 	github.com/docker/cli v29.10.2+incompatible
 	github.com/docker/hub-tool v0.4.6
@@ -50,18 +50,18 @@ require (
 	github.com/aliyun/credentials-go v1.3.2 // indirect
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.51.1 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.7 // indirect
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.12 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.2 // indirect
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.16 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.19 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.19 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.15 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.19 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.45.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.27 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.15 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.14.3 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.39.8 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.8 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.19 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.2 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.2 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 // indirect
 	github.com/aws/smithy-go v1.31.2 // indirect
 	github.com/awslabs/amazon-ecr-credential-helper/ecr-login v0.10.1 // indirect
 	github.com/blang/semver v3.5.1+incompatible // indirect
